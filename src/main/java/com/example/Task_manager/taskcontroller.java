@@ -1,4 +1,4 @@
-package com.example.task_manager;
+package com.example.Task_manager;
 import java.util.Arrays;
 import java.util.List;
 
@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequestMapping("/tasks")
-public class TaskController {
+public class taskcontroller {
 private Long nextId = 4L;
     private final List<Task> tasks = Arrays.asList(
             new Task(1L, "Learn Spring Boot", "Watch tutorials and code along", false),
@@ -27,7 +27,7 @@ private Long nextId = 4L;
     @GetMapping("/{id}")
     public Task getTaskById(@PathVariable Long id) {
         for (Task task : tasks) {
-            if (task.getId().equals(id)) {
+            if (task.getId()==id) {
                 return task;
             }
         }
